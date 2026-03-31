@@ -1,0 +1,22 @@
+{
+    "name": "mq2ha",
+    "version": "2026.3.3",
+    "funding_url": "",
+    "new_install_prompt_erase": false,
+    "builds": [
+        {
+        "chipFamily": "ESP32",
+        "improv": true,
+        "parts": [
+            { "path": "bootloader.bin", "offset":  4096},
+            { "path": "partitions.bin", "offset":  32768},
+            { "path": "firmware.bin", "offset":  65536},
+            { "path": "firmware.bin", "offset":  1376256}
+        ],
+        "ota": {
+            "md5": "72c9cda3c98e2a2fe1ef3340a0e37049",
+            "path": "firmware.ota.bin"
+          }
+        }
+    ]
+}
