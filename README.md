@@ -37,7 +37,7 @@ ESP32 sẽ kết nối vào dường kết nối giữa stm32 và ESP01 để l�
 
 ![prototype2](/pics/prototype2.png)
 
-
+![demo](/pics/demo.png)
 
 # 4. Nạp firmware
 
@@ -65,3 +65,6 @@ Sau khi ESP32 kết nối WiFi thành công, Home Assistant sẽ tự động ph
 1. Trên Home Assistant, vào **Settings** → **Devices & Services**
 2. Sẽ có thông báo phát hiện thiết bị ESPHome mới, nhấn **Configure**
 3. Nhấn **Submit** và thiết bị sẽ được thêm vào Home Assistant
+4. Tận hưởng thành quả
+
+![sensor](/pics/sensors.png)
