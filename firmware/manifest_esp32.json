@@ -1,11 +1,11 @@
 {
-    "name": "mq2ha",
-    "version": "2026.3.3",
+    "name": "mq2hacom",
+    "version": "2026.4.0",
     "funding_url": "",
     "new_install_prompt_erase": false,
     "builds": [
         {
-        "chipFamily": "ESP32",
+        "chipFamily": "ESP32-C3",
         "improv": true,
         "parts": [
             { "path": "bootloader.bin", "offset":  4096},
@@ -14,7 +14,7 @@
             { "path": "firmware.bin", "offset":  1376256}
         ],
         "ota": {
-            "md5": "72c9cda3c98e2a2fe1ef3340a0e37049",
+            "md5": "54a6b4a6ecba44b9c649904c3d792e0d",
             "path": "firmware.ota.bin"
           }
         }

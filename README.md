@@ -3,7 +3,17 @@ Mang data từ mppt MQ vào homeassitant
 
 # 1. Ý Tưởng
 
-ESP32 sẽ kết nối vào dường uart giữa stm32 và ESP01 để lấy data và đẩy về homeassitant
+ESP32 sẽ kết nối vào dường kết nối giữa stm32 và ESP01 để lấy data và đẩy về homeassitant.
+
+**Ưu điểm:**
+- Lấy dữ liệu local không phụ thuộc vào cloud server.
+- Thời gian update dữ liệu nhanh.
+- Có thể chủ động thiết kế giao diện.
+- Tích hợp vào hệ thống có sẵn, quản lý tất cả trên 1 app.
+
+**Nhược điểm:**
+- Cần thêm phần cứng.
+- Cần phải mở sạc để cắm thêm hardware.
 
 # 2. Schematic
 
@@ -11,13 +21,23 @@ ESP32 sẽ kết nối vào dường uart giữa stm32 và ESP01 để lấy dat
 
 # 3. Phần cứng
 
-## 3.1 Hàn bằng tay
+## 3.1 Phần cứng cần có
+
+- esp32 c3 supper mini
+- dây nối mạch hoặc adpater pcb
+- tay hàn, chì
+
+## 3.2 Bản hàn thủ công
 
 ![prototype1](/pics/prototype1.png)
 
-## 3.2 Bản PCB
+**Cẩn thận kẻo tạch con IC Wi-Fi nhé các bạn.**
+
+## 3.3 Bản PCB
 
 ![prototype2](/pics/prototype2.png)
+
+
 
 # 4. Nạp firmware
 
@@ -31,7 +51,7 @@ ESP32 sẽ kết nối vào dường uart giữa stm32 và ESP01 để lấy dat
 
 ## 5.1 Cài đặt WiFi
 
-Sau khi nạp firmware, ESP32 sẽ phát ra một WiFi AP với tên `solarbox_dongle`.
+Sau khi nạp firmware, ESP32 sẽ phát ra một WiFi AP với tên `solarbox.uk`.
 
 1. Kết nối điện thoại hoặc máy tính vào WiFi AP đó
 2. Trình duyệt sẽ tự động mở trang cấu hình, nếu không hãy truy cập [http://192.168.4.1](http://192.168.4.1)
